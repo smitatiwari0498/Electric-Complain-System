@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+/* Remove top spacing added by banner */
+body {
+  top: 0px !important;
+}
+
+/* Hide Google logo tooltip */
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background: none !important;
+  box-shadow: none !important;
+}
